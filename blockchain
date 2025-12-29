@@ -1,0 +1,18 @@
+class Block:
+    def __init__(self, index, previous_hash, timestamp, data, hash):
+        self.index = index
+        self.previous_hash = previous_hash
+        self.timestamp = timestamp
+        self.data = data
+        self.hash = hash
+
+def create_genesis_block():
+    return Block(0, "0", "01/01/2023", "Genesis Block", "hash_genesis")
+
+def main():
+    blockchain = [create_genesis_block()]
+    print("Genesis Block Created:")
+    print(blockchain[0].__dict__)
+
+if __name__ == "__main__":
+    main()
